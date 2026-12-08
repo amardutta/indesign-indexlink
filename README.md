@@ -54,9 +54,8 @@ Released under the MIT License. See [LICENSE](LICENSE) for details.
 
 ## Author
 
-Developed by **Amarjyoti Dutta** for **FeelFirst Publishing LLP**.
-
-GitHub: [@amardutta](https://github.com/amardutta)
+**Developer:** [Amarjyoti Dutta](https://github.com/amardutta)  
+**Repository:** [github.com/amardutta/indesign-indexlink](https://github.com/amardutta/indesign-indexlink)
 
 ---
 
