@@ -60,4 +60,4 @@ GitHub: [@amardutta](https://github.com/amardutta)
 
 ---
 
-*FeelFirst IndexLink is an independent publishing utility and is not affiliated with or endorsed by Adobe.*
+*InDesign IndexLink is an independent publishing utility and is not affiliated with or endorsed by Adobe.*
