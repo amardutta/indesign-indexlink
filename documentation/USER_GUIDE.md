@@ -4,7 +4,7 @@
 
 **Version documented:** 0.4.4  
 **Script format:** Adobe InDesign ExtendScript (`.jsx`)  
-**Copyright:** Copyright © 2026 Amarjyoti Dutta. All rights reserved.
+**Copyright:** Copyright © 2026 Amarjyoti Dutta.
 
 ---
 
@@ -186,4 +186,4 @@ Always perform this review on the working copy before transferring the links int
 
 ---
 
-Copyright © 2026 Amarjyoti Dutta. All rights reserved.
+Copyright © 2026 Amarjyoti Dutta.
